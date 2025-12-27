@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Services Menu - XP Theme</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: url('https://d7hftxdivxxvm.cloudfront.net/?height=1024&quality=80&resize_to=fit&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2F1E2blfmrxuSPUH-2oc08gw%252F14273043642_d63ded6c05_o%2B%25281%2529.png&width=1024') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+    .window, .tools {
+      background: #fff;
+      border: 2px solid #003399;
+      border-radius: 6px;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+    .window {
+      width: 500px;
+    }
+    .tools {
+      width: 350px;
+      height: fit-content;
+    }
+    .title-bar, .tools-title {
+      background: linear-gradient(to bottom, #0a64ad, #003399);
+      color: white;
+      padding: 6px 10px;
+      font-weight: bold;
+      border-bottom: 2px solid #003399;
+      border-radius: 4px 4px 0 0;
+    }
+    .menu {
+      padding: 15px;
+      background: #ece9d8;
+    }
+    .menu button {
+      display: block;
+      width: 100%;
+      margin: 6px 0;
+      padding: 8px;
+      border: 2px solid #999;
+      border-radius: 4px;
+      background: #f0f0f0;
+      font-size: 14px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .menu button:hover {
+      background: #d6e4f2;
+      border-color: #003399;
+    }
+    .output {
+      padding: 15px;
+      background: #fff;
+      border-top: 2px solid #ccc;
+      min-height: 120px;
+      font-size: 14px;
+    }
+    h3 {
+      margin-top: 0;
+      color: #003399;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin: 4px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 6px;
+      text-align: left;
+    }
+    th {
+      background: #d6e4f2;
+      color: #003399;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Window -->
+    <div class="window">
+      <div class="title-bar">Online Services Menu</div>
+      <div class="menu">
+        <button onclick="showDigitalMarketing()">📈 Digital Marketing & Advertising</button>
+        <button onclick="showWebDevelopment()">💻 Web & App Development</button>
+        <button onclick="showCreativeBranding()">🎨 Creative & Branding</button>
+        <button onclick="showITCloud()">☁️ IT & Cloud Services</button>
+        <button onclick="showVideoEditing()">🎬 Video Editing</button>
+        <button onclick="showPaidAds()">💰 Online Paid Ads</button>
+      </div>
+      <div class="output" id="output">Select a category above.</div>
+    </div>
+
+    <!-- Right Tools Table -->
+    <div class="tools">
+      <div class="tools-title">Software Tools</div>
+      <table>
+        <tr>
+          <th>Service</th>
+          <th>Software</th>
+        </tr>
+        <tr>
+          <td>Digital Marketing</td>
+          <td>Google Analytics, SEMrush, Ahrefs, Mailchimp</td>
+        </tr>
+        <tr>
+          <td>Web Development</td>
+          <td>VS Code, Node.js, React, TailwindCSS</td>
+        </tr>
+        <tr>
+          <td>Creative & Branding</td>
+          <td>Adobe Photoshop, Illustrator, Canva</td>
+        </tr>
+        <tr>
+          <td>IT & Cloud</td>
+          <td>AWS, Azure, Google Cloud, cPanel</td>
+        </tr>
+        <tr>
+          <td>Video Editing</td>
+          <td>Adobe Premiere Pro, After Effects, Final Cut Pro</td>
+        </tr>
+        <tr>
+          <td>Online Paid Ads</td>
+          <td>Google Ads, Facebook Ads Manager, LinkedIn Ads</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    function showDigitalMarketing() {
+      document.getElementById("output").innerHTML = `
+        <h3>Digital Marketing & Advertising</h3>
+        <ul>
+          <li>SEO</li>
+          <li>SEM/PPC</li>
+          <li>Social Media Marketing</li>
+          <li>Content Marketing</li>
+        </ul>`;
+    }
+
+    function showWebDevelopment() {
+      document.getElementById("output").innerHTML = `
+        <h3>Web & App Development</h3>
+        <ul>
+          <li>Website Design & Development</li>
+          <li>Mobile App Development</li>
+          <li>E-commerce Store Setup</li>
+          <li>Landing Page Optimization</li>
+        </ul>`;
+    }
+
+    function showCreativeBranding() {
+      document.getElementById("output").innerHTML = `
+        <h3>Creative & Branding</h3>
+        <ul>
+          <li>Graphic Design</li>
+          <li>Video Production</li>
+          <li>Copywriting</li>
+          <li>UI/UX Design</li>
+        </ul>`;
+    }
+
+    function showITCloud() {
+      document.getElementById("output").innerHTML = `
+        <h3>IT & Cloud Services</h3>
+        <ul>
+          <li>Web Hosting</li>
+          <li>Cloud Storage</li>
+          <li>Cybersecurity</li>
+          <li>SaaS Platforms</li>
+        </ul>`;
+    }
+
+    function showVideoEditing() {
+      document.getElementById("output").innerHTML = `
+        <h3>Video Editing</h3>
+        <ul>
+          <li>Corporate Video Editing</li>
+          <li>Social Media Shorts</li>
+          <li>Motion Graphics & Animation</li>
+          <li>Post-production & Color Grading</li>
+        </ul>`;
+    }
+
+    function showPaidAds() {
+      document.getElementById("output").innerHTML = `
+        <h3>Online Paid Ads</h3>
+        <ul>
+          <li>Google Ads Campaigns</li>
+          <li>Facebook & Instagram Ads</li>
+          <li>LinkedIn Sponsored Ads</li>
+          <li>YouTube Video Ads</li>
+          <li>Retargeting Campaigns</li>
+        </ul>`;
+    }
+  </script>
+</body>
+</html>
